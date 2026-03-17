@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "@linear/sdk": "^77.0.0",
+    "commander": "^14.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@types/bun": "latest"
+  },
+  "name": "linear-graph-view",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}

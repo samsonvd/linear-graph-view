@@ -1,0 +1,10 @@
+[tools]
+bun = "latest"
+node = "latest"
+"npm:vite" = "latest"
+
+[tool_alias]
+vite = "npm:vite"
+
+[tasks.start]
+run = "vite"
