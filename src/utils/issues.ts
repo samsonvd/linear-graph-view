@@ -1,7 +1,7 @@
 import type {LinearAdapter} from "./linear.ts";
 import {type Issue, IssueRelation, type IssueRelationType, ProjectMilestone} from "@linear/sdk";
 
-type EnrichedIssue = {
+export type EnrichedIssue = {
     original: Issue,
     id: string,
     title: string,

@@ -8,8 +8,13 @@ export class LinearAdapter {
     }
 
     async getProjectFromUrl(projectUrl: string) {
-        const projectUrlParts = projectUrl.split("-")
-        const projectId = projectUrlParts[projectUrlParts.length - 1]!
+        const url = new URL(projectUrl);
+        const projectUrlParts = url.pathname.split("-")
+        let projectId = projectUrlParts[projectUrlParts.length - 1]!
+        if (projectId.includes("/")) {
+            projectId = projectId.split("/")[0]!
+        }
+        // console.debug("Parsed project id", { projectId })
         return this.client.project(projectId);
     }
 

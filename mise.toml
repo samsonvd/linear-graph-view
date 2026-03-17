@@ -6,5 +6,18 @@ node = "latest"
 [tool_alias]
 vite = "npm:vite"
 
-[tasks.start]
-run = "vite"
+[tasks.build]
+description = "Build a binary"
+usage = """
+arg "[outfile]" help="Output file to write"
+"""
+run = "bun build src/index.ts --compile --outfile ${usage_outfile:-linear-graph-view}"
+
+[tasks.run]
+description = "Run the tool from source"
+run = "bun run src/index.ts"
+
+[tasks.runb]
+description = "Build the binary and run it"
+depends = "build"
+run = "./linear-graph-view"
