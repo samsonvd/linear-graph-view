@@ -1,5 +1,16 @@
 # linear-graph-view
 
+_Command line tool to generate dependency graphs from Linear in a variety of formats_
+
+## Usage
+
+```shell
+mise run build
+./linea-graph-view graph <project-url> -o mermaid --skip-done 
+```
+
+## Development
+
 To install dependencies:
 
 ```bash
